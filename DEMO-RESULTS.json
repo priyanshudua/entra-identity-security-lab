@@ -1,0 +1,17 @@
+[
+  {
+    "identity": "casey",
+    "finding": "privileged_identity_not_mfa_ready",
+    "severity": "high"
+  },
+  {
+    "identity": "jamie",
+    "finding": "disabled_identity_retains_privilege",
+    "severity": "medium"
+  },
+  {
+    "identity": "morgan",
+    "finding": "expired_contractor_still_enabled",
+    "severity": "high"
+  }
+]

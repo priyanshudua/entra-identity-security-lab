@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-01-15",
+  "users": [
+    {
+      "name": "alex",
+      "enabled": true,
+      "roles": [
+        "User"
+      ],
+      "mfa_ready": true,
+      "type": "employee",
+      "expires": null
+    },
+    {
+      "name": "casey",
+      "enabled": true,
+      "roles": [
+        "Global Administrator"
+      ],
+      "mfa_ready": false,
+      "type": "employee",
+      "expires": null
+    },
+    {
+      "name": "jamie",
+      "enabled": false,
+      "roles": [
+        "User Administrator"
+      ],
+      "mfa_ready": true,
+      "type": "employee",
+      "expires": null
+    },
+    {
+      "name": "morgan",
+      "enabled": true,
+      "roles": [
+        "User"
+      ],
+      "mfa_ready": true,
+      "type": "contractor",
+      "expires": "2026-01-10"
+    }
+  ]
+}

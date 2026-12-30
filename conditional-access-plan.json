@@ -1,0 +1,24 @@
+{
+  "kind": "human_review_plan_not_api_payload",
+  "display_name": "LAB | Pilot | Require MFA",
+  "state": "report-only",
+  "include_groups": [
+    "LAB-Pilot-Users"
+  ],
+  "exclude_accounts": [
+    "verified emergency-access identities"
+  ],
+  "target_resources": [
+    "selected lab cloud app"
+  ],
+  "grant_controls": [
+    "require MFA"
+  ],
+  "validation": [
+    "verify emergency exclusions",
+    "What If evaluation",
+    "review report-only sign-in results",
+    "seek approval before enforcement"
+  ],
+  "rollback": "Disable or remove the pilot policy in the disposable tenant only."
+}
